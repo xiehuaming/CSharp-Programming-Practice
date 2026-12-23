@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\bin\Debug\net8.0\ScoreDemo.exe
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\bin\Debug\net8.0\ScoreDemo.deps.json
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\bin\Debug\net8.0\ScoreDemo.runtimeconfig.json
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\bin\Debug\net8.0\ScoreDemo.dll
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\bin\Debug\net8.0\ScoreDemo.pdb
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.dll
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\refint\ScoreDemo.dll
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.pdb
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ScoreDemo.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\2.1-2 可空类型综合应用\obj\Debug\net8.0\ref\ScoreDemo.dll
