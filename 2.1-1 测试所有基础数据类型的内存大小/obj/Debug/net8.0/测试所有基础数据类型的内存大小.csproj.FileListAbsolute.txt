@@ -1,0 +1,28 @@
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.exe
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.deps.json
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.runtimeconfig.json
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.dll
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.pdb
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.AssemblyInfoInputs.cache
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.AssemblyInfo.cs
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.csproj.CoreCompileInputs.cache
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.dll
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\refint\测试所有基础数据类型的内存大小.dll
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.pdb
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.genruntimeconfig.cache
+C:\Users\25398\Desktop\2.1\测试所有基础数据类型的内存大小\obj\Debug\net8.0\ref\测试所有基础数据类型的内存大小.dll
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.exe
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.deps.json
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.runtimeconfig.json
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.dll
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\bin\Debug\net8.0\测试所有基础数据类型的内存大小.pdb
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.dll
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\refint\测试所有基础数据类型的内存大小.dll
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.pdb
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\测试所有基础数据类型的内存大小.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\2.1-1 测试所有基础数据类型的内存大小\obj\Debug\net8.0\ref\测试所有基础数据类型的内存大小.dll
