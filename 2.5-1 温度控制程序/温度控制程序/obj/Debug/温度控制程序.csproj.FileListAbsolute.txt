@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\bin\Debug\温度控制程序.exe.config
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\bin\Debug\温度控制程序.exe
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\bin\Debug\温度控制程序.pdb
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\obj\Debug\温度控制程序.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\obj\Debug\温度控制程序.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\obj\Debug\温度控制程序.exe
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\obj\Debug\温度控制程序.pdb
+D:\Book2026\03 整理\代码\2.5-2 温度控制程序\温度控制程序\obj\Debug\温度控制程序.exe.config

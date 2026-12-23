@@ -1,0 +1,48 @@
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.Cache
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+E:\My Documents\教学相关\Windows程序设计\上机代码\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.Cache
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+I:\上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.Cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csprojResolveAssemblyReference.cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.Cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.Cache
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+E:\个人文件夹\03-2 上课\Windows程序设计\上机\上机5\上机_绘制大十字光标(WindowsForms)\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csprojResolveAssemblyReference.cache
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe.config
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.exe
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\bin\Debug\CrossMouseApp.pdb
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Form1.resources
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.Properties.Resources.resources
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.pdb
+D:\Book2026\03 整理\代码\7.1-1 绘制大十字光标\绘制大十字光标\CrossMouseApp\CrossMouseApp\obj\x86\Debug\CrossMouseApp.exe.config

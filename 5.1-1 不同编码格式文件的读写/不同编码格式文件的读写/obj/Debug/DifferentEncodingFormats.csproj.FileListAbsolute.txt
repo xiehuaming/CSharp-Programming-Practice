@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\bin\Debug\DifferentEncodingFormats.exe.config
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\bin\Debug\DifferentEncodingFormats.exe
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\bin\Debug\DifferentEncodingFormats.pdb
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\obj\Debug\DifferentEncodingFormats.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\obj\Debug\DifferentEncodingFormats.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\obj\Debug\DifferentEncodingFormats.exe
+D:\Book2026\03 整理\代码\5.1-1 不同编码格式文件的读写\不同编码格式文件的读写\obj\Debug\DifferentEncodingFormats.pdb

@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\打印九九乘法表.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\打印九九乘法表.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\打印九九乘法表.exe.config
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\打印九九乘法表.exe
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\打印九九乘法表.pdb
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\打印九九乘法表.exe
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\打印九九乘法表.pdb
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\打印九九乘法表.exe.config

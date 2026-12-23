@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\bin\Debug\EightQueensProblem_Recursive.exe.config
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\bin\Debug\EightQueensProblem_Recursive.exe
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\bin\Debug\EightQueensProblem_Recursive.pdb
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\obj\Debug\EightQueensProblem_Recursive.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\obj\Debug\EightQueensProblem_Recursive.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\obj\Debug\EightQueensProblem_Recursive.exe
+D:\Book2026\03 整理\代码\2.6-2 八皇后问题\八皇后问题-递归回溯法\obj\Debug\EightQueensProblem_Recursive.pdb

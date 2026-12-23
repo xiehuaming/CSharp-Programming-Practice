@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\bin\Debug\CalculatingAge.exe.config
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\bin\Debug\CalculatingAge.exe
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\bin\Debug\CalculatingAge.pdb
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\obj\Debug\CalculatingAge.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\obj\Debug\CalculatingAge.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\obj\Debug\CalculatingAge.exe
+D:\Book2026\03 整理\代码\3.3-2 使用DateTime类计算年龄与日期差\DateTime类计算年龄\obj\Debug\CalculatingAge.pdb

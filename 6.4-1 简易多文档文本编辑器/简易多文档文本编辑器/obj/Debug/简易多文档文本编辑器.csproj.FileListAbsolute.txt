@@ -1,0 +1,11 @@
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.Properties.Resources.resources
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\bin\Debug\简易多文档文本编辑器.exe.config
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\bin\Debug\简易多文档文本编辑器.exe
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\bin\Debug\简易多文档文本编辑器.pdb
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.exe
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.pdb
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.MainForm.resources
+D:\Book2026\03 整理\代码\6.4-1 简易多文档文本编辑器\简易多文档文本编辑器\obj\Debug\简易多文档文本编辑器.childDocumentForm.resources

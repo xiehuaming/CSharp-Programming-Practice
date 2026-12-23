@@ -1,0 +1,14 @@
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\bin\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.exe
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\bin\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.deps.json
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\bin\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.runtimeconfig.json
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\bin\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.dll
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\bin\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.pdb
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.AssemblyInfoInputs.cache
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.AssemblyInfo.cs
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.csproj.CoreCompileInputs.cache
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.dll
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\refint\创建Temperature类，封装摄氏度、华氏度、开尔文温度.dll
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.pdb
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\创建Temperature类，封装摄氏度、华氏度、开尔文温度.genruntimeconfig.cache
+D:\vs2022\Textbook\mypart\test3.2\test3.2类的封装\创建Temperature类，封装摄氏度、华氏度、开尔文温度\创建Temperature类，封装摄氏度、华氏度、开尔文温度\obj\Debug\net8.0\ref\创建Temperature类，封装摄氏度、华氏度、开尔文温度.dll

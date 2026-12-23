@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\bin\Debug\net8.0\ClassVsStructInstantiation.exe
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\bin\Debug\net8.0\ClassVsStructInstantiation.deps.json
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\bin\Debug\net8.0\ClassVsStructInstantiation.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\bin\Debug\net8.0\ClassVsStructInstantiation.dll
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\bin\Debug\net8.0\ClassVsStructInstantiation.pdb
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.dll
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\refint\ClassVsStructInstantiation.dll
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.pdb
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ClassVsStructInstantiation.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.1-3 学生类和结构体比较\实现学生信息的类与结构体版本并对比实例化行为\obj\Debug\net8.0\ref\ClassVsStructInstantiation.dll

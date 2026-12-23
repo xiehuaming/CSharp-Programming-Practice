@@ -1,0 +1,28 @@
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.exe
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.deps.json
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.runtimeconfig.json
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.pdb
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.AssemblyInfoInputs.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.AssemblyInfo.cs
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.csproj.CoreCompileInputs.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\refint\题目二为学生类扩展属性与索引器.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.pdb
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.genruntimeconfig.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目二为学生类扩展属性与索引器\obj\Debug\net8.0\ref\题目二为学生类扩展属性与索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.exe
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.deps.json
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\题目二为学生类扩展属性与索引器.pdb
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\refint\题目二为学生类扩展属性与索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.pdb
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\题目二为学生类扩展属性与索引器.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\ref\题目二为学生类扩展属性与索引器.dll

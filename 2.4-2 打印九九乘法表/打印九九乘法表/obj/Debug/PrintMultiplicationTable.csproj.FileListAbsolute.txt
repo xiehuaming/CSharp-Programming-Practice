@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\PrintMultiplicationTable.exe.config
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\PrintMultiplicationTable.exe
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\bin\Debug\PrintMultiplicationTable.pdb
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\PrintMultiplicationTable.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\PrintMultiplicationTable.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\PrintMultiplicationTable.exe
+D:\Book2026\03 整理\代码\2.4-3 打印九九乘法表\打印九九乘法表\obj\Debug\PrintMultiplicationTable.pdb

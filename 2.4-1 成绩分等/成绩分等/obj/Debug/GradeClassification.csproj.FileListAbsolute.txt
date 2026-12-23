@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\GradeClassification.exe.config
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\GradeClassification.exe
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\GradeClassification.pdb
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\GradeClassification.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\GradeClassification.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\GradeClassification.exe
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\GradeClassification.pdb

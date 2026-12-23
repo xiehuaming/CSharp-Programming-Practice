@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\StudentClassExperiment.exe
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\StudentClassExperiment.deps.json
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\StudentClassExperiment.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\StudentClassExperiment.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\StudentClassExperiment.pdb
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\refint\StudentClassExperiment.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.pdb
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\StudentClassExperiment.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\ref\StudentClassExperiment.dll

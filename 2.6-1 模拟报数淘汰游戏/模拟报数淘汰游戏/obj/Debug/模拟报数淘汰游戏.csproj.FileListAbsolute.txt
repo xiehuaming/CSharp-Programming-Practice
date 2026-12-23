@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\bin\Debug\模拟报数淘汰游戏.exe.config
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\bin\Debug\模拟报数淘汰游戏.exe
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\bin\Debug\模拟报数淘汰游戏.pdb
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\obj\Debug\模拟报数淘汰游戏.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\obj\Debug\模拟报数淘汰游戏.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\obj\Debug\模拟报数淘汰游戏.exe
+D:\Book2026\03 整理\代码\2.6-1 模拟报数淘汰游戏\模拟报数淘汰游戏\obj\Debug\模拟报数淘汰游戏.pdb

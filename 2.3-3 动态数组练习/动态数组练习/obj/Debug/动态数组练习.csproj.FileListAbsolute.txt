@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\bin\Debug\动态数组练习.exe.config
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\bin\Debug\动态数组练习.exe
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\bin\Debug\动态数组练习.pdb
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\obj\Debug\动态数组练习.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\obj\Debug\动态数组练习.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\obj\Debug\动态数组练习.exe
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\obj\Debug\动态数组练习.pdb
+D:\Book2026\03 整理\代码\2.3-3 动态数组练习\动态数组练习\obj\Debug\动态数组练习.exe.config

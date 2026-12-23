@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\bin\Debug\LINQ学生成绩数据查询实验.exe.config
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\bin\Debug\LINQ学生成绩数据查询实验.exe
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\bin\Debug\LINQ学生成绩数据查询实验.pdb
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\obj\Debug\LINQ学生成绩数据查询实验.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\obj\Debug\LINQ学生成绩数据查询实验.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\obj\Debug\LINQ学生成绩数据查询实验.exe
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\obj\Debug\LINQ学生成绩数据查询实验.pdb
+D:\Book2026\03 整理\代码\5.4-1 LINQ学生成绩数据查询实验\LINQ学生成绩数据查询实验\obj\Debug\LINQ学生成绩数据查询实验.exe.config

@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\数组基础操作.exe.config
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\数组基础操作.exe
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\数组基础操作.pdb
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\数组基础操作.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\数组基础操作.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\数组基础操作.exe
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\数组基础操作.pdb
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\数组基础操作.exe.config

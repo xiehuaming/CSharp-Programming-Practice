@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JaggedArrayExercise", "JaggedArrayExercise.csproj", "{49E079F9-B088-48E6-B567-6AD39BD3BDB9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{49E079F9-B088-48E6-B567-6AD39BD3BDB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49E079F9-B088-48E6-B567-6AD39BD3BDB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49E079F9-B088-48E6-B567-6AD39BD3BDB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49E079F9-B088-48E6-B567-6AD39BD3BDB9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55C2A1B3-5049-4137-BC55-40F2209CFA34}
+	EndGlobalSection
+EndGlobal

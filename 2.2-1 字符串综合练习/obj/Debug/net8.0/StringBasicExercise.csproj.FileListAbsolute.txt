@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\StringBasicExercise.exe
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\StringBasicExercise.deps.json
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\StringBasicExercise.runtimeconfig.json
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\StringBasicExercise.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\StringBasicExercise.pdb
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\refint\StringBasicExercise.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.pdb
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\StringBasicExercise.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\ref\StringBasicExercise.dll

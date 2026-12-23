@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\bin\Debug\net8.0\学生类JSON序列化.exe
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\bin\Debug\net8.0\学生类JSON序列化.deps.json
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\bin\Debug\net8.0\学生类JSON序列化.runtimeconfig.json
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\bin\Debug\net8.0\学生类JSON序列化.dll
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\bin\Debug\net8.0\学生类JSON序列化.pdb
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.dll
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\refint\学生类JSON序列化.dll
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.pdb
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\学生类JSON序列化.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\5.2-2 学生类JSON序列化\学生类JSON序列化\obj\Debug\net8.0\ref\学生类JSON序列化.dll

@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\bin\Debug\net8.0\CalculateAreasCirclesRectangles.exe
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\bin\Debug\net8.0\CalculateAreasCirclesRectangles.deps.json
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\bin\Debug\net8.0\CalculateAreasCirclesRectangles.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\bin\Debug\net8.0\CalculateAreasCirclesRectangles.dll
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\bin\Debug\net8.0\CalculateAreasCirclesRectangles.pdb
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.dll
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\refint\CalculateAreasCirclesRectangles.dll
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.pdb
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\CalculateAreasCirclesRectangles.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.2-1 计算圆形与矩形的面积\计算圆形与矩形的面积\obj\Debug\net8.0\ref\CalculateAreasCirclesRectangles.dll

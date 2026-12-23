@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\bin\Debug\AlarmClockDemo.exe.config
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\bin\Debug\AlarmClockDemo.exe
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\bin\Debug\AlarmClockDemo.pdb
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\obj\Debug\AlarmClockDemo.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\obj\Debug\AlarmClockDemo.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\obj\Debug\AlarmClockDemo.exe
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\obj\Debug\AlarmClockDemo.pdb
+D:\Book2026\03 整理\代码\4.2-1 事件机制模拟闹钟\事件机制模拟闹钟\obj\Debug\AlarmClockDemo.exe.config

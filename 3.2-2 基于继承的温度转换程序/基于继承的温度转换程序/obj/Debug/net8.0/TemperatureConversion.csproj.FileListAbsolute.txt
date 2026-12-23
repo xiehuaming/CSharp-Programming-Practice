@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\bin\Debug\net8.0\TemperatureConversion.exe
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\bin\Debug\net8.0\TemperatureConversion.deps.json
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\bin\Debug\net8.0\TemperatureConversion.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\bin\Debug\net8.0\TemperatureConversion.dll
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\bin\Debug\net8.0\TemperatureConversion.pdb
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.dll
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\refint\TemperatureConversion.dll
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.pdb
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\TemperatureConversion.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.2-3 基于继承的温度转换程序\基于继承的温度转换程序\obj\Debug\net8.0\ref\TemperatureConversion.dll

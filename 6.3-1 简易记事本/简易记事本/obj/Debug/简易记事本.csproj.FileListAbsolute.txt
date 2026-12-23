@@ -1,0 +1,11 @@
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\bin\Debug\简易记事本.exe.config
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\bin\Debug\简易记事本.exe
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\bin\Debug\简易记事本.pdb
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.Form1.resources
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.Properties.Resources.resources
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.exe
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.pdb
+D:\Book2026\03 整理\代码\6.3-1 简易记事本\简易记事本\obj\Debug\简易记事本.exe.config

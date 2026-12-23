@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\字符串综合练习.exe
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\字符串综合练习.deps.json
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\字符串综合练习.runtimeconfig.json
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\字符串综合练习.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\bin\Debug\net8.0\字符串综合练习.pdb
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\refint\字符串综合练习.dll
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.pdb
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\字符串综合练习.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\2.2-1 字符串综合练习\obj\Debug\net8.0\ref\字符串综合练习.dll

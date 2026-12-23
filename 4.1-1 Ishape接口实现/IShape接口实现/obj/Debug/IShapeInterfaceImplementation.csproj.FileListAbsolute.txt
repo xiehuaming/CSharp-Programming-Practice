@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShapeInterfaceImplementation.exe.config
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShapeInterfaceImplementation.exe
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShapeInterfaceImplementation.pdb
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShapeInterfaceImplementation.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShapeInterfaceImplementation.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShapeInterfaceImplementation.exe
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShapeInterfaceImplementation.pdb

@@ -1,0 +1,14 @@
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\学生类扩展属性和索引器.exe
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\学生类扩展属性和索引器.deps.json
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\学生类扩展属性和索引器.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\学生类扩展属性和索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\bin\Debug\net8.0\学生类扩展属性和索引器.pdb
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\refint\学生类扩展属性和索引器.dll
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.pdb
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\学生类扩展属性和索引器.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.1-2 学生类实现属性和索引器\为学生类扩展属性与索引器\obj\Debug\net8.0\ref\学生类扩展属性和索引器.dll

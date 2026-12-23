@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\成绩分等.exe.config
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\成绩分等.exe
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\bin\Debug\成绩分等.pdb
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\成绩分等.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\成绩分等.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\成绩分等.exe
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\成绩分等.pdb
+D:\Book2026\03 整理\代码\2.4-1 成绩分等\成绩分等\obj\Debug\成绩分等.exe.config

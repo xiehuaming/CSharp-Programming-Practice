@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\bin\Debug\BasicApplicationMathClass.exe.config
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\bin\Debug\BasicApplicationMathClass.exe
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\bin\Debug\BasicApplicationMathClass.pdb
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\obj\Debug\BasicApplicationMathClass.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\obj\Debug\BasicApplicationMathClass.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\obj\Debug\BasicApplicationMathClass.exe
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\obj\Debug\BasicApplicationMathClass.pdb
+D:\Book2026\03 整理\代码\3.3-1 Math类基本应用\Math类基本应用\obj\Debug\BasicApplicationMathClass.exe.config

@@ -1,0 +1,28 @@
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.exe
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.deps.json
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.runtimeconfig.json
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.pdb
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.AssemblyInfoInputs.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.AssemblyInfo.cs
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.csproj.CoreCompileInputs.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\refint\题目一定义学生类并实现初始化与信息展示.dll
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.pdb
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.genruntimeconfig.cache
+C:\Users\salan\Desktop\2.1-2.5\第三章\3.1类、结构体基本实验-陶陶\3.1\题目一定义学生类并实现初始化与信息展示\obj\Debug\net8.0\ref\题目一定义学生类并实现初始化与信息展示.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.exe
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.deps.json
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.runtimeconfig.json
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\bin\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.pdb
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.GeneratedMSBuildEditorConfig.editorconfig
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.AssemblyInfoInputs.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.AssemblyInfo.cs
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\refint\题目一定义学生类并实现初始化与信息展示.dll
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.pdb
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\题目一定义学生类并实现初始化与信息展示.genruntimeconfig.cache
+D:\Book2026\03 整理\代码\3.1-1 定义学生类\定义学生类并实现初始化与信息展示\obj\Debug\net8.0\ref\题目一定义学生类并实现初始化与信息展示.dll

@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\bin\Debug\StudentPerformanceStatistic.exe.config
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\bin\Debug\StudentPerformanceStatistic.exe
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\bin\Debug\StudentPerformanceStatistic.pdb
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\obj\Debug\StudentPerformanceStatistic.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\obj\Debug\StudentPerformanceStatistic.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\obj\Debug\StudentPerformanceStatistic.exe
+D:\Book2026\03 整理\代码\5.1-2 学生成绩统计分析\学生成绩统计分析\obj\Debug\StudentPerformanceStatistic.pdb

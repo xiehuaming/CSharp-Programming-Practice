@@ -1,0 +1,22 @@
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.exe.config
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.exe
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.pdb
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.AssemblyReference.cache
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.Form1.resources
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.Properties.Resources.resources
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.GenerateResource.cache
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.CoreCompileInputs.cache
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.exe
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.pdb
+D:\桌面\教材\6.1\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.exe.config
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.exe.config
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.exe
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\bin\Debug\信息展示器.pdb
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.AssemblyReference.cache
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.exe.config
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.Form1.resources
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.Properties.Resources.resources
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.GenerateResource.cache
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.csproj.CoreCompileInputs.cache
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.exe
+D:\Book2026\02 撰写\6.1-7.1 2026.02.22\6.1-7.1\6.1WinForm基本控件实验（一）-杨阳\6.1\信息展示器\信息展示器\obj\Debug\信息展示器.pdb

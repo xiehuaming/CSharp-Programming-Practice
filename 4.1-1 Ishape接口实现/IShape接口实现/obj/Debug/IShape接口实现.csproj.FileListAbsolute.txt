@@ -1,0 +1,8 @@
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShape接口实现.exe.config
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShape接口实现.exe
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\bin\Debug\IShape接口实现.pdb
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShape接口实现.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShape接口实现.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShape接口实现.exe
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShape接口实现.pdb
+D:\Book2026\03 整理\代码\4.1-1 Ishape接口实现\IShape接口实现\obj\Debug\IShape接口实现.exe.config

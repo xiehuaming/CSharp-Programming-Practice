@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "学生信息展示窗体程序", "学生信息展示窗体程序\学生信息展示窗体程序.csproj", "{B3CB640A-D494-434F-9272-ACA788ABA626}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B3CB640A-D494-434F-9272-ACA788ABA626}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B3CB640A-D494-434F-9272-ACA788ABA626}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B3CB640A-D494-434F-9272-ACA788ABA626}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B3CB640A-D494-434F-9272-ACA788ABA626}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9DE1AAC-054E-4735-87F0-9B6382509864}
+	EndGlobalSection
+EndGlobal

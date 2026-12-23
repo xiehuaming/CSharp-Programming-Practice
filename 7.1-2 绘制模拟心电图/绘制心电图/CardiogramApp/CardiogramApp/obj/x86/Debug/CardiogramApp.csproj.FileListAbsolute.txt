@@ -1,0 +1,42 @@
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Form1.resources
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Properties.Resources.resources
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.GenerateResource.Cache
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.pdb
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+E:\Csharp\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.pdb
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Form1.resources
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Properties.Resources.resources
+D:\我的文档\教学相关\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.GenerateResource.Cache
+G:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+G:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.pdb
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Form1.resources
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Properties.Resources.resources
+I:\上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.GenerateResource.Cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.pdb
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csprojResolveAssemblyReference.cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Form1.resources
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Properties.Resources.resources
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.GenerateResource.Cache
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+E:\2024上课\Windows程序设计\上机\上机5\上机_绘制心电图(WindowsForms)\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe.config
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.exe
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\bin\Debug\CardiogramApp.pdb
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Form1.resources
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.Properties.Resources.resources
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.pdb
+D:\Book2026\03 整理\代码\7.1-2 绘制模拟心电图\绘制心电图\CardiogramApp\CardiogramApp\obj\x86\Debug\CardiogramApp.exe.config

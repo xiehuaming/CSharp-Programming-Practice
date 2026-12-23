@@ -1,0 +1,7 @@
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\BasicArrayOperations.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\BasicArrayOperations.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\BasicArrayOperations.exe.config
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\BasicArrayOperations.exe
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\bin\Debug\BasicArrayOperations.pdb
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\BasicArrayOperations.exe
+D:\Book2026\03 整理\代码\2.3-1 数组基础操作\数组基础操作\obj\Debug\BasicArrayOperations.pdb

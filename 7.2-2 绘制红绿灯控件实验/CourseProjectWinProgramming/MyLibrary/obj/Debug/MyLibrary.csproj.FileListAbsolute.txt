@@ -1,0 +1,36 @@
+D:\Temp\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.TrafficLightControl.resources
+D:\Temp\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.GenerateResource.Cache
+D:\Temp\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.dll
+D:\Temp\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.pdb
+D:\Temp\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.dll
+D:\Temp\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.pdb
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.dll
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.pdb
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.TrafficLightControl.resources
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.GenerateResource.Cache
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.dll
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.pdb
+C:\个人文件夹\10 待处理工作\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csprojResolveAssemblyReference.cache
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.dll
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.pdb
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csprojResolveAssemblyReference.cache
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.TrafficLightControl.resources
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.GenerateResource.Cache
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.dll
+E:\2024上课\教学辅助工作相关\2023.12.07 21地信 Windows程序设计 课程设计\Code\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.pdb
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.dll
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.pdb
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.TrafficLightControl.resources
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.dll
+D:\Book2026\03 整理\代码\7.2-2\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.pdb
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.dll
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\bin\Debug\MyLibrary.pdb
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.AssemblyReference.cache
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.TrafficLightControl.resources
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.GenerateResource.cache
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.csproj.CoreCompileInputs.cache
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.dll
+D:\Book2026\03 整理\代码\7.2-2 绘制红绿灯控件实验\CourseProjectWinProgramming\MyLibrary\obj\Debug\MyLibrary.pdb
